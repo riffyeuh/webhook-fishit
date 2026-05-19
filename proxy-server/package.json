@@ -1,0 +1,20 @@
+{
+  "name": "fishit-webhook-proxy",
+  "version": "1.0.0",
+  "description": "Webhook proxy server for Fish It! Roblox to Discord notifications",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express-rate-limit": "^7.1.4"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
